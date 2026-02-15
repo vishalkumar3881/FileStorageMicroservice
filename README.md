@@ -31,3 +31,5 @@ Swagger
 Bearer Token Authentication
 Secure file naming
 Centralized error handling
+
+![Swagger UI](Screenshot 2026-02-15 131448.png)
